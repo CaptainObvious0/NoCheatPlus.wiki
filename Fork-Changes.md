@@ -13,9 +13,12 @@ _The Fix:_ The new swimming speed was fixed by raising the allowed speed for NoC
 **NoCheatPlus Issues**
 Some issues taken from NoCheatPlus/Issues has been fixed with this fork.
 __Feeding a parrot a cookie flags for NoSwing__ - Fixed by exempting parrots
+
 __Placing blocks on ladders and carpets would flag for Blockplace.Direction__ - Fixed by allowing blocks to be placed against ladders and carpets
+
 __In some cases, KeepAlive could be flagged when a player first joins the server__ - Fixed by adding a configurable time until the check enables after the player joins
 
 **Added Checks/Improvements**
 __InventoryMove__ - Prevents players from interacting with their inventory if they should not be allowed to (Can fix some mods such as AutoArmor, AutoPotion, AutoSoup, etc...)
+
 __NoSlowDown__ - Added speeds to soul sand to prevent faster speeds walking on soul sand
