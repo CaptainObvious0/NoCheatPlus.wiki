@@ -6,7 +6,7 @@ _False Positives:_ More work needs to be done to prevent fastClick false positiv
 
 **Moving.SurvivalFly Improvements**
 
-_Directional checking_: Prevent sprinting faster movements backwards, and side to side. More investigation will needed to be done to see how to prevent this.
+_Directional checking_: Prevent faster movements backwards, and side to side. More investigation will needed to be done to see how to prevent this.
 
 _Login Delay/Teleport Delay_: Added a configurable time to delay checking players after login/teleport. Since players joining may be lagging at first or loading lots of chunks causing lag, a delay should be put in place to prevent false positives.
 
