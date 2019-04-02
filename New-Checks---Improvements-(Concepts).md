@@ -26,7 +26,7 @@ _Click Patterns_: More pattern checking, checking for constant yaw/pitch changes
 
 **Misc Checks/Improvements**
 
-_Gutenberg_: Add edit times to books as well (similar to AutoSign) and allow configurable page limit
+_Gutenberg_: ~~Add edit times to books as well (similar to AutoSign) and allow configurable page limit~~ Seems spigot already has a book edit time check? Added config options for page limits.
 
 _Actions Improvements_: Allow for more conditions to be added for cancel. This would attempt to integrate Conditional Commands into NCP. Here's an example of a use of conditional canceling: vl>5 cancel:ping<150&tps>19.0 vl>25 cancel:ping<300&tps>18.0
 
