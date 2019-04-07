@@ -8,6 +8,12 @@ Any new changes to the NoCheatPlus config will be listed here
 | :------ | :------------- |
 | Seconds | Adds a delay before checking a player upon login. This prevents players from flagging if they just recently joined |
 
+### FightSync - New Check
+| Option  | Description    |
+| :------ | :------------- |
+| Threshold | Amount of times the check needs to be triggered before it is considered a violation |
+| reset_count | After x amount of hits, the threshold will reset. This prevents false positives from slowly building up the threshold |
+
 ## Fight
 
 ### Angle
