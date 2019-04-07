@@ -1,8 +1,8 @@
 **FastClick Improvements**
 
-_Chest Open Limit_: Prevent unlawful times between opening a chest and interacting with it. Will help prevent cheats such as ChestStealer. This will work by checking the time between the player opening a chest and clicking within it. 
+_Chest Open Limit_: ~~Prevent unlawful times between opening a chest and interacting with it. Will help prevent cheats such as ChestStealer. This will work by checking the time between the player opening a chest and clicking within it.~~ (Added, FastClick.Limit.Chest) 
 
-_False Positives:_ More work needs to be done to prevent fastClick false positives. A configurable list of inventory names could be added where inventories with a name (stated in the config) will not be checked. More investigation will need to be done to find the source of these other false positives.
+_False Positives:_ More work needs to be done to prevent fastClick false positives. ~~A configurable list of inventory names could be added where inventories with a name (stated in the config) will not be checked.~~ (Added) More investigation will need to be done to find the source of these other false positives.
 
 **Moving.SurvivalFly Improvements**
 
@@ -10,17 +10,17 @@ _Directional checking_: Prevent faster movements backwards, and side to side. Mo
 
 _Login Delay/Teleport Delay_: Add a configurable time to delay checking players after login/teleport. Since players joining may be lagging at first or loading lots of chunks causing lag, a delay should be put in place to prevent false positives.
 
-_Water Walk check_ Prevent players from walking on water. NCP already has a water walk check, but it does not check for walking directly above water, only if the player is already in water. This could be done by checking the block below the player (water) and making sure above that block is air, then we can use the methods from water walk, for above water.
+_Water Walk check_: ~~Prevent players from walking on water. NCP already has a water walk check, but it does not check for walking directly above water, only if the player is already in water. This could be done by checking the block below the player (water) and making sure above that block is air, then we can use the methods from water walk, for above water.~~ (Added, new tag watermove, checks for movement above water)
 
 **Block Place/Interaction Improvements**
 
-_Scaffold Prevention_: More needs to be done to prevent the scaffold cheat, or placing blocks quickly under the player. This could be prevented by checking fast yaw/pitch changes when placing a block down. More research will need to be done to have better methods to prevent this.
+_Scaffold Prevention_: More needs to be done to prevent the scaffold cheat, or placing blocks quickly under the player. This could be prevented by checking fast yaw/pitch changes when placing a block down. More research will need to be done to have better methods to prevent this. (Added a scaffold check, more information needs to be checked to improve this, but a majority of scaffold checks are detected)
 
 **Fight Improvements**
 
 _False Positives_: Add a config option to each fight check to prevent checking against mobs, and allow more leniency when mobs are stacked into one area.
 
-_Packet Checks_: Add more packet checks to check for packet order. Some KillAura mods may send packets out of order while fighting, which can be checked by checking the packet order/time. Latency needs to be accounted for with this check, since when a player is lagging, packets may be sent in groups. 
+_Packet Checks_: ~~Add more packet checks to check for packet order. Some KillAura mods may send packets out of order while fighting, which can be checked by checking the packet order/time. Latency needs to be accounted for with this check, since when a player is lagging, packets may be sent in groups.~~ (Added with FightSync. This detects packets not in sync with the server, still looking to add more pattern/heuristic checks) 
 
 _Click Patterns_: More pattern checking, checking for constant yaw/pitch changes, a constant cps (AutoClicker,) and more WrongTurn improvements. (Attempt to finish the ToDo for wrong turn, the notes by asofold.)
 
