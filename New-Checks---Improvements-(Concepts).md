@@ -22,7 +22,11 @@ _False Positives_: Add a config option to each fight check to prevent checking a
 
 _Packet Checks_: ~~Add more packet checks to check for packet order. Some KillAura mods may send packets out of order while fighting, which can be checked by checking the packet order/time. Latency needs to be accounted for with this check, since when a player is lagging, packets may be sent in groups.~~ (Added with FightSync. This detects packets not in sync with the server, still looking to add more pattern/heuristic checks) 
 
-_Click Patterns_: More pattern checking, checking for constant yaw/pitch changes, a constant cps (AutoClicker,) and more WrongTurn improvements. (Attempt to finish the ToDo for wrong turn, the notes by asofold.)
+_Click Patterns/Improvements_: Attempt to find patterns in clicks, to prevent cheats such as AutoClicker. Also add a long term CPS check.
+
+__Yaw & Pitch Patterns__: Attempt to find patterns in yaw and pitch changes
+
+__Fight Accuracy__: Check for the players accuracy over a period of time. 
 
 **Misc Checks/Improvements**
 
